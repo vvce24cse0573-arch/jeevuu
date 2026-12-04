@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-  return "Hello Students! Python Docker Container executed successfully"
-  
-  if __name__ == "__main__":
+    return "Hello Students! Python Docker Container executed successfully"
+
+if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
